@@ -1,0 +1,2 @@
+
+w obec -> wobec 
